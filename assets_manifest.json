@@ -2,15 +2,15 @@
   "schema_version": "1.0",
   "release_tag": "v1.0.0-beta",
   "repository": "ayushsinghrajput9097939338-crypto/kamakhyaai-assets",
-  "generated_at": "2026-12-14T04:07:19Z",
+  "generated_at": "2026-12-14T04:18:47Z",
   "base_download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta",
   "manifest_release_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/assets_manifest.json",
   "summary": {
     "total_files": 250,
-    "required_files": 153,
-    "optional_files": 97,
-    "required_total_bytes": 80769345,
-    "optional_total_bytes": 951391628,
+    "required_files": 178,
+    "optional_files": 72,
+    "required_total_bytes": 94256143,
+    "optional_total_bytes": 937904830,
     "total_bytes": 1032160973
   },
   "groups": {
@@ -39,10 +39,15 @@
       "count": 4,
       "size_bytes": 11716920
     },
-    "backgrounds_optional": {
-      "required": false,
-      "count": 25,
-      "size_bytes": 13486798
+    "backgrounds_solid": {
+      "required": true,
+      "count": 10,
+      "size_bytes": 64250
+    },
+    "backgrounds_themes": {
+      "required": true,
+      "count": 15,
+      "size_bytes": 13422548
     },
     "backgrounds_thumbnails": {
       "required": true,
@@ -913,8 +918,8 @@
       "local_path": "backgrounds/images/solid/bg_solid_01_midnight_navy.webp",
       "size_bytes": 5158,
       "sha256": "815475e335d71916a41b98a7b269f65833cc1a41723db254fc692ac69f571b31",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_solid",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_01_midnight_navy.webp"
     },
     {
@@ -922,8 +927,8 @@
       "local_path": "backgrounds/images/solid/bg_solid_02_warm_ivory.webp",
       "size_bytes": 8232,
       "sha256": "9c0d32b51d31f38e331ef865f445d7f0842935c5dc57b95377ecb9762c8ddef7",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_solid",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_02_warm_ivory.webp"
     },
     {
@@ -931,8 +936,8 @@
       "local_path": "backgrounds/images/solid/bg_solid_03_sage_green.webp",
       "size_bytes": 7570,
       "sha256": "73572f882c467efc8b805309960297f7b7f55a0b1c547075a190fc12d08c6511",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_solid",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_03_sage_green.webp"
     },
     {
@@ -940,8 +945,8 @@
       "local_path": "backgrounds/images/solid/bg_solid_04_dusty_lavender.webp",
       "size_bytes": 9798,
       "sha256": "bf9c87fda2157500f7bef0cee7a43c40202dbfc1b7913ca5f2bfa0d67aa30f2c",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_solid",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_04_dusty_lavender.webp"
     },
     {
@@ -949,8 +954,8 @@
       "local_path": "backgrounds/images/solid/bg_solid_05_muted_rose.webp",
       "size_bytes": 6910,
       "sha256": "cef1a5ba5ff3734a288ac7a4d89165f9a9aedfb1343b4df2aaff9a9dd49b3808",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_solid",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_05_muted_rose.webp"
     },
     {
@@ -958,8 +963,8 @@
       "local_path": "backgrounds/images/solid/bg_solid_06_white.webp",
       "size_bytes": 3396,
       "sha256": "1f0aac370f63f57fda942a0d7c0a4e8c986fa4f7f0bca501e154de7a7885d9f8",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_solid",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_06_white.webp"
     },
     {
@@ -967,8 +972,8 @@
       "local_path": "backgrounds/images/solid/bg_solid_07_dark_black.webp",
       "size_bytes": 4386,
       "sha256": "47668f98c0acee25c45dd6be6562f6d50600b1a1a5dc35f70e9fd34cb6423ea2",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_solid",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_07_dark_black.webp"
     },
     {
@@ -976,8 +981,8 @@
       "local_path": "backgrounds/images/solid/bg_solid_08_aubergine.webp",
       "size_bytes": 5440,
       "sha256": "b36b1c63aa31f2e7a68b1649916eea87186acf497458e14280bae7836b03a896",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_solid",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_08_aubergine.webp"
     },
     {
@@ -985,8 +990,8 @@
       "local_path": "backgrounds/images/solid/bg_solid_09_shy_violet.webp",
       "size_bytes": 5960,
       "sha256": "889f077cb25dc1c1c0346b2a0b001f2bbd7fabf8bf798e63b952399e106fc93b",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_solid",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_09_shy_violet.webp"
     },
     {
@@ -994,8 +999,8 @@
       "local_path": "backgrounds/images/solid/bg_solid_10_baby_pink.webp",
       "size_bytes": 7400,
       "sha256": "1c31773a807541c1ef95f9f067ecd8f4903d58b447f1006f1d46fe0ac609355f",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_solid",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_10_baby_pink.webp"
     },
     {
@@ -1003,8 +1008,8 @@
       "local_path": "backgrounds/images/themes/bg_01_sakura_dream_garden.webp",
       "size_bytes": 1380642,
       "sha256": "08a75f1bac2f4183923b21002cc71fefc2b72441d34736e0fcc9249d1d784600",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_themes",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_01_sakura_dream_garden.webp"
     },
     {
@@ -1012,8 +1017,8 @@
       "local_path": "backgrounds/images/themes/bg_02_kingdom_above_clouds.webp",
       "size_bytes": 544624,
       "sha256": "6645c0c5a3ee1ac1bdc0cd7028602c4388dece2b006d4deeaa2a32abc18c0ac0",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_themes",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_02_kingdom_above_clouds.webp"
     },
     {
@@ -1021,8 +1026,8 @@
       "local_path": "backgrounds/images/themes/bg_03_enchanted_moonlight_forest.webp",
       "size_bytes": 1076310,
       "sha256": "ca9bb6775b72f9f9cc8904382228c00784df38e248b968c22a998ae15baf1477",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_themes",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_03_enchanted_moonlight_forest.webp"
     },
     {
@@ -1030,8 +1035,8 @@
       "local_path": "backgrounds/images/themes/bg_04_cozy_midnight_apartment.webp",
       "size_bytes": 1436542,
       "sha256": "a8c2277d7d23585ffb5751e884d202c9304bc6346cdc9c88f67de2113b95d6ac",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_themes",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_04_cozy_midnight_apartment.webp"
     },
     {
@@ -1039,8 +1044,8 @@
       "local_path": "backgrounds/images/themes/bg_05_neon_future_city.webp",
       "size_bytes": 1081812,
       "sha256": "0a3cfdfae6d9c25f98674999917ee598f207c8e90b87271afeca2fc73ed456f6",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_themes",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_05_neon_future_city.webp"
     },
     {
@@ -1048,8 +1053,8 @@
       "local_path": "backgrounds/images/themes/bg_06_emerald_mountain_paradise.webp",
       "size_bytes": 1404572,
       "sha256": "13d2b97550df76fbd1bd47d33a01664b268f8d1457284f9404056e9f14e9d1eb",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_themes",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_06_emerald_mountain_paradise.webp"
     },
     {
@@ -1057,8 +1062,8 @@
       "local_path": "backgrounds/images/themes/bg_07_golden_desert_oasis.webp",
       "size_bytes": 600916,
       "sha256": "c9c033118eca0fab32ebd55b70b2e57ec56fb679c9baba3f78be6e57a78647fa",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_themes",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_07_golden_desert_oasis.webp"
     },
     {
@@ -1066,8 +1071,8 @@
       "local_path": "backgrounds/images/themes/bg_08_crystal_wonderland.webp",
       "size_bytes": 847840,
       "sha256": "3362dfac581353fcd92d473a2e583b7192daaafed717a1118c85a089ceb05886",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_themes",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_08_crystal_wonderland.webp"
     },
     {
@@ -1075,8 +1080,8 @@
       "local_path": "backgrounds/images/themes/bg_09_ocean_of_dreams.webp",
       "size_bytes": 784392,
       "sha256": "31bbf784d3da598b34eb3e550139e5896928da05c6206e4ce9f1ba4af14b5f7a",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_themes",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_09_ocean_of_dreams.webp"
     },
     {
@@ -1084,8 +1089,8 @@
       "local_path": "backgrounds/images/themes/bg_10_winter_wonderland_village.webp",
       "size_bytes": 671964,
       "sha256": "7762f32a432d0a3f6f95b0218ba63ee3a7df7daa8f899e9e7b0c14e193f48942",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_themes",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_10_winter_wonderland_village.webp"
     },
     {
@@ -1093,8 +1098,8 @@
       "local_path": "backgrounds/images/themes/bg_11_imperial_marble_palace.webp",
       "size_bytes": 801870,
       "sha256": "a8c582854a15b6105dee2a0da9e52f553724ed0db8b738167e31ff4df6de80b2",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_themes",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_11_imperial_marble_palace.webp"
     },
     {
@@ -1102,8 +1107,8 @@
       "local_path": "backgrounds/images/themes/bg_12_lost_underwater_kingdom.webp",
       "size_bytes": 533056,
       "sha256": "dba03f25d74e3fabacf83de4682a90e92179648b3d57c98587dbff6abd3ffb6e",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_themes",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_12_lost_underwater_kingdom.webp"
     },
     {
@@ -1111,8 +1116,8 @@
       "local_path": "backgrounds/images/themes/bg_13_celestial_observatory.webp",
       "size_bytes": 542040,
       "sha256": "4018a55a7c8793db0da2d1d6e89b5e0528d016d785689c3928289362acbe6232",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_themes",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_13_celestial_observatory.webp"
     },
     {
@@ -1120,8 +1125,8 @@
       "local_path": "backgrounds/images/themes/bg_14_grand_ancient_library.webp",
       "size_bytes": 1138692,
       "sha256": "b23b4a2e6c6bd860fdb80b8f763a0e1fedf4076f164511f3dbcbfd1ae778d02c",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_themes",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_14_grand_ancient_library.webp"
     },
     {
@@ -1129,8 +1134,8 @@
       "local_path": "backgrounds/images/themes/bg_15_lantern_river_kingdom.webp",
       "size_bytes": 577276,
       "sha256": "0260fd4ee1f94fa116cab60d6fd6676a333b3b080666bd66e1a2e124b406957f",
-      "required": false,
-      "download_group": "backgrounds_optional",
+      "required": true,
+      "download_group": "backgrounds_themes",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_15_lantern_river_kingdom.webp"
     },
     {
@@ -1719,15 +1724,6 @@
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_20_under_the_milky_way.mp4"
     },
     {
-      "name": "modelcard_aaradhya.webp",
-      "local_path": "model_cards/modelcard_aaradhya.webp",
-      "size_bytes": 996348,
-      "sha256": "410e13e39e9db763a07d34601c7a1f8438e2fcfeb6f38a4c77f448a05835147e",
-      "required": true,
-      "download_group": "model_cards",
-      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_aaradhya.webp"
-    },
-    {
       "name": "modelcard_aaru.webp",
       "local_path": "model_cards/modelcard_aaru.webp",
       "size_bytes": 971382,
@@ -1753,6 +1749,15 @@
       "required": true,
       "download_group": "model_cards",
       "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_aayan.webp"
+    },
+    {
+      "name": "modelcard_aradhya.webp",
+      "local_path": "model_cards/modelcard_aradhya.webp",
+      "size_bytes": 996348,
+      "sha256": "410e13e39e9db763a07d34601c7a1f8438e2fcfeb6f38a4c77f448a05835147e",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_aradhya.webp"
     },
     {
       "name": "modelcard_avinash.webp",

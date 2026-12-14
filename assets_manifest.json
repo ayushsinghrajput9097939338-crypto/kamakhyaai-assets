@@ -1,0 +1,2325 @@
+{
+  "schema_version": "1.0",
+  "release_tag": "v1.0.0-beta",
+  "repository": "ayushsinghrajput9097939338-crypto/kamakhyaai-assets",
+  "generated_at": "2026-12-14T04:07:19Z",
+  "base_download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta",
+  "manifest_release_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/assets_manifest.json",
+  "summary": {
+    "total_files": 250,
+    "required_files": 153,
+    "optional_files": 97,
+    "required_total_bytes": 80769345,
+    "optional_total_bytes": 951391628,
+    "total_bytes": 1032160973
+  },
+  "groups": {
+    "avatars_optional": {
+      "required": false,
+      "count": 48,
+      "size_bytes": 743104624
+    },
+    "default_avatars": {
+      "required": true,
+      "count": 2,
+      "size_bytes": 14167364
+    },
+    "animations": {
+      "required": true,
+      "count": 38,
+      "size_bytes": 8686432
+    },
+    "animations_metadata": {
+      "required": true,
+      "count": 1,
+      "size_bytes": 4511
+    },
+    "audio": {
+      "required": false,
+      "count": 4,
+      "size_bytes": 11716920
+    },
+    "backgrounds_optional": {
+      "required": false,
+      "count": 25,
+      "size_bytes": 13486798
+    },
+    "backgrounds_thumbnails": {
+      "required": true,
+      "count": 45,
+      "size_bytes": 1270726
+    },
+    "backgrounds_videos": {
+      "required": false,
+      "count": 20,
+      "size_bytes": 183083286
+    },
+    "model_cards": {
+      "required": true,
+      "count": 50,
+      "size_bytes": 53294942
+    },
+    "plan_badges": {
+      "required": true,
+      "count": 2,
+      "size_bytes": 2603744
+    },
+    "user_dps": {
+      "required": true,
+      "count": 15,
+      "size_bytes": 741626
+    }
+  },
+  "assets": [
+    {
+      "name": "char_aaru.vrm",
+      "local_path": "characters/anime/female/char_aaru.vrm",
+      "size_bytes": 17867696,
+      "sha256": "52b9b5f48d07cc26cdaaf9cc998edc808797f831374d1a9fe70f67ebe4d94ef8",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_aaru.vrm"
+    },
+    {
+      "name": "char_aashi.vrm",
+      "local_path": "characters/anime/female/char_aashi.vrm",
+      "size_bytes": 23193728,
+      "sha256": "ba52346b790c1a8f1ebaeecbf32c566929b6e203e10fe82fa4ed45e12678066a",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_aashi.vrm"
+    },
+    {
+      "name": "char_aradhya.vrm",
+      "local_path": "characters/anime/female/char_aradhya.vrm",
+      "size_bytes": 4025236,
+      "sha256": "740e95ff88ef08f143a4ab9d14cb6f2cb4af9fbe8356b5405cdf55787ccda454",
+      "required": true,
+      "download_group": "default_avatars",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_aradhya.vrm"
+    },
+    {
+      "name": "char_hina.vrm",
+      "local_path": "characters/anime/female/char_hina.vrm",
+      "size_bytes": 17135488,
+      "sha256": "930bee7b761dc294874b1107610b459bf3e15ccc786c48ac4a2d41f3bb354b84",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_hina.vrm"
+    },
+    {
+      "name": "char_hinata.vrm",
+      "local_path": "characters/anime/female/char_hinata.vrm",
+      "size_bytes": 20154724,
+      "sha256": "061e5d3a08ed93defa68c977c217e67ed6410442f45a7df83fd23c30498c41c2",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_hinata.vrm"
+    },
+    {
+      "name": "char_jaanu.vrm",
+      "local_path": "characters/anime/female/char_jaanu.vrm",
+      "size_bytes": 15512404,
+      "sha256": "172890d86029b511c01e8f3cd8f08ebe514df9ede6ad9208dd0afd60743f7f09",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_jaanu.vrm"
+    },
+    {
+      "name": "char_jaanvi.vrm",
+      "local_path": "characters/anime/female/char_jaanvi.vrm",
+      "size_bytes": 15998020,
+      "sha256": "1ebe33392dfb5558ff7d2965b91294a63107389dd34382b1b3c18ff28888b622",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_jaanvi.vrm"
+    },
+    {
+      "name": "char_juhi.vrm",
+      "local_path": "characters/anime/female/char_juhi.vrm",
+      "size_bytes": 18573796,
+      "sha256": "a2b5c45a9527ee01154b6e0c18b4769d687285b08d3511a1a6dff3d8e2e444b1",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_juhi.vrm"
+    },
+    {
+      "name": "char_maanvi.vrm",
+      "local_path": "characters/anime/female/char_maanvi.vrm",
+      "size_bytes": 25241528,
+      "sha256": "6a194093e44bc0aa3578d0b6ea27d1426fd2d7ed3a9facaa7d78f87f057c5295",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_maanvi.vrm"
+    },
+    {
+      "name": "char_mahi.vrm",
+      "local_path": "characters/anime/female/char_mahi.vrm",
+      "size_bytes": 22161696,
+      "sha256": "f9fd1d8e76f945d82182159c4eb7ddc0a0695f67d465f808c5e4fe12c857d6b5",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_mahi.vrm"
+    },
+    {
+      "name": "char_mahima.vrm",
+      "local_path": "characters/anime/female/char_mahima.vrm",
+      "size_bytes": 18266832,
+      "sha256": "42d15e378127e814225a6533f54188eff6cbcc9e917bb0276e0c393b3dc261fb",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_mahima.vrm"
+    },
+    {
+      "name": "char_mishti.vrm",
+      "local_path": "characters/anime/female/char_mishti.vrm",
+      "size_bytes": 18294032,
+      "sha256": "6571dd5d921108e01560d8289bb33b1ff6c9b93373077a30bdd794b376136197",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_mishti.vrm"
+    },
+    {
+      "name": "char_ritika.vrm",
+      "local_path": "characters/anime/female/char_ritika.vrm",
+      "size_bytes": 17027408,
+      "sha256": "9b1a99598a28dfbbe56556c36f1a43457bd4da29e32f266408b9d4c0b4485377",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_ritika.vrm"
+    },
+    {
+      "name": "char_rudrani.vrm",
+      "local_path": "characters/anime/female/char_rudrani.vrm",
+      "size_bytes": 20535848,
+      "sha256": "47c9da44bd0e69d7875ec18baaae866f0d871d7942332f9870b8b667b4fade0e",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_rudrani.vrm"
+    },
+    {
+      "name": "char_shweta.vrm",
+      "local_path": "characters/anime/female/char_shweta.vrm",
+      "size_bytes": 18644284,
+      "sha256": "bd06d568b1163506865733977caf03f90bafe35b91555b28674a481af0950feb",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_shweta.vrm"
+    },
+    {
+      "name": "char_sri.vrm",
+      "local_path": "characters/anime/female/char_sri.vrm",
+      "size_bytes": 17434608,
+      "sha256": "133748dd5997c433036e2df933979a7a87b82fcfd47f3aca703eefa4f992b507",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_sri.vrm"
+    },
+    {
+      "name": "char_vaani.vrm",
+      "local_path": "characters/anime/female/char_vaani.vrm",
+      "size_bytes": 15761180,
+      "sha256": "611084f66647ed94f1a6b04d10ed8a481da081a12384d807ec3daae257d1d21f",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_vaani.vrm"
+    },
+    {
+      "name": "char_avinash.vrm",
+      "local_path": "characters/anime/male/char_avinash.vrm",
+      "size_bytes": 14733284,
+      "sha256": "8656af991ddd9ef8421b88f4c291dfde2c76729ebdfa8873a4d2559385be2eb8",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_avinash.vrm"
+    },
+    {
+      "name": "char_ayush.vrm",
+      "local_path": "characters/anime/male/char_ayush.vrm",
+      "size_bytes": 18037816,
+      "sha256": "a1f2dc852bfc4f67525c85a139c319ffe18a51115f24790922cbc52dcf3cea8d",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_ayush.vrm"
+    },
+    {
+      "name": "char_bhairav.vrm",
+      "local_path": "characters/anime/male/char_bhairav.vrm",
+      "size_bytes": 16245476,
+      "sha256": "2595a8107407470c0a1d807774fa03e72eb9b05424cab3fa02c6fe73186b423e",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_bhairav.vrm"
+    },
+    {
+      "name": "char_daksh.vrm",
+      "local_path": "characters/anime/male/char_daksh.vrm",
+      "size_bytes": 19545796,
+      "sha256": "42cb83bf95f64f702d624604562f7d7f700ba4d0b4d63c06328ce92754b4b1ce",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_daksh.vrm"
+    },
+    {
+      "name": "char_jisan.vrm",
+      "local_path": "characters/anime/male/char_jisan.vrm",
+      "size_bytes": 19463256,
+      "sha256": "75b7ebf73df5d5b20364a387e02459b0851820fbce8de0852ff5de50cbefca36",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_jisan.vrm"
+    },
+    {
+      "name": "char_kairav.vrm",
+      "local_path": "characters/anime/male/char_kairav.vrm",
+      "size_bytes": 17617548,
+      "sha256": "8e015e53f2629d1779b9b2414800974af5f26120c5cfd361c9f11385b94ecba8",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_kairav.vrm"
+    },
+    {
+      "name": "char_kartik.vrm",
+      "local_path": "characters/anime/male/char_kartik.vrm",
+      "size_bytes": 16238600,
+      "sha256": "3b2f040dc296e97d920e2d36a8bde6804e4969ef77415bd6897482dfdf4d939b",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_kartik.vrm"
+    },
+    {
+      "name": "char_nishant.vrm",
+      "local_path": "characters/anime/male/char_nishant.vrm",
+      "size_bytes": 10142128,
+      "sha256": "dbac9c79779a604ce6f4590c55eb99d6fa723e827010656dad55dcc66362b885",
+      "required": true,
+      "download_group": "default_avatars",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_nishant.vrm"
+    },
+    {
+      "name": "char_parth.vrm",
+      "local_path": "characters/anime/male/char_parth.vrm",
+      "size_bytes": 15964776,
+      "sha256": "696dfca69cf2033246ac041d1f1466b41b76be31b73ee541a965262c22bee578",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_parth.vrm"
+    },
+    {
+      "name": "char_reyansh.vrm",
+      "local_path": "characters/anime/male/char_reyansh.vrm",
+      "size_bytes": 20015220,
+      "sha256": "6ad4acb74c2ea91b46a2c6755243efd9da4e0857635b659acd55d0de5832330a",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_reyansh.vrm"
+    },
+    {
+      "name": "char_ritik.vrm",
+      "local_path": "characters/anime/male/char_ritik.vrm",
+      "size_bytes": 17340768,
+      "sha256": "3424bb9f4b7058009f573f59e4fc65b5e1b8807cdf603e7e58a3daf9546321b6",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_ritik.vrm"
+    },
+    {
+      "name": "char_rudra.vrm",
+      "local_path": "characters/anime/male/char_rudra.vrm",
+      "size_bytes": 21361560,
+      "sha256": "027bbcbbb1f6ce5af822a06534e417267c30844794a969a86de02ab2ac4e5122",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_rudra.vrm"
+    },
+    {
+      "name": "char_shaurya.vrm",
+      "local_path": "characters/anime/male/char_shaurya.vrm",
+      "size_bytes": 18755528,
+      "sha256": "4f68825b0f576124f84429309bd92db61f2888c14ec42d0f4ed5385cd6325fa7",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_shaurya.vrm"
+    },
+    {
+      "name": "char_shivansh.vrm",
+      "local_path": "characters/anime/male/char_shivansh.vrm",
+      "size_bytes": 14209520,
+      "sha256": "5966a5ef4f8761d450ae515f3b478bc127203e5fa61500619003fdc38e4167cd",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_shivansh.vrm"
+    },
+    {
+      "name": "char_veer.vrm",
+      "local_path": "characters/anime/male/char_veer.vrm",
+      "size_bytes": 15022380,
+      "sha256": "86ea991b8a4b87bb7cd54e39a513650232db28b72f405b9062ae1a76c94b825c",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_veer.vrm"
+    },
+    {
+      "name": "char_vijay.vrm",
+      "local_path": "characters/anime/male/char_vijay.vrm",
+      "size_bytes": 18055076,
+      "sha256": "3bbfe01d69e955cecbe9d015fd16462097e65642da0b975af528f335af84f9c1",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_vijay.vrm"
+    },
+    {
+      "name": "char_yuvraj.vrm",
+      "local_path": "characters/anime/male/char_yuvraj.vrm",
+      "size_bytes": 15872988,
+      "sha256": "8c4e9d819d7ca898819ad640926688fee035252098738493a743bfce36176775",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_yuvraj.vrm"
+    },
+    {
+      "name": "char_aayan.vrm",
+      "local_path": "characters/pets/char_aayan.vrm",
+      "size_bytes": 9192432,
+      "sha256": "ea4b95e788c108d927b0e728a423d275901377028b9cf0aa7806b4104e5dc2fd",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_aayan.vrm"
+    },
+    {
+      "name": "char_billo.vrm",
+      "local_path": "characters/pets/char_billo.vrm",
+      "size_bytes": 3816960,
+      "sha256": "d525d2810dd69a716aaf050914d150fb0999f0753e89f9e4270d2a61ecd1213b",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_billo.vrm"
+    },
+    {
+      "name": "char_bimbo.vrm",
+      "local_path": "characters/pets/char_bimbo.vrm",
+      "size_bytes": 6091996,
+      "sha256": "8a1a99a61e9ed2979a1d4700608863297def004b71eb514a3d13638224a7172c",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_bimbo.vrm"
+    },
+    {
+      "name": "char_coco.vrm",
+      "local_path": "characters/pets/char_coco.vrm",
+      "size_bytes": 6238040,
+      "sha256": "4ceba2e54c886db980eb597c643168912d54f99d23fbf96cf2fd50b7f67748d8",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_coco.vrm"
+    },
+    {
+      "name": "char_kaju.vrm",
+      "local_path": "characters/pets/char_kaju.vrm",
+      "size_bytes": 6419100,
+      "sha256": "ca17f366fe2969e8e9467080da17d85e5975225c6061240c100b14890ef5fa7e",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_kaju.vrm"
+    },
+    {
+      "name": "char_kiwi.vrm",
+      "local_path": "characters/pets/char_kiwi.vrm",
+      "size_bytes": 6163288,
+      "sha256": "a807dcd6055c0fc536d039618a6dfef0467078af3d5686a0ecbbe27ee603f091",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_kiwi.vrm"
+    },
+    {
+      "name": "char_kulfi.vrm",
+      "local_path": "characters/pets/char_kulfi.vrm",
+      "size_bytes": 12201548,
+      "sha256": "376b2bbb72b6755bea524797fa810432583fc92154d1c4cbef910ddba2b9b226",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_kulfi.vrm"
+    },
+    {
+      "name": "char_max.vrm",
+      "local_path": "characters/pets/char_max.vrm",
+      "size_bytes": 7542368,
+      "sha256": "cdf76fd651b507187e7f33352283076dde3f38f669031dc0e83349d66255c074",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_max.vrm"
+    },
+    {
+      "name": "char_pihu.vrm",
+      "local_path": "characters/pets/char_pihu.vrm",
+      "size_bytes": 35313692,
+      "sha256": "a5fa188ca91bbdb275b558961f32d5f1a3f4d14af0d3a73a4b58d9b49d01d6bd",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_pihu.vrm"
+    },
+    {
+      "name": "char_reyan.vrm",
+      "local_path": "characters/pets/char_reyan.vrm",
+      "size_bytes": 10554560,
+      "sha256": "1b3afa4793a1849b9577b17ed7de23e179bc38420192354beea531e553b62236",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_reyan.vrm"
+    },
+    {
+      "name": "char_sheru.vrm",
+      "local_path": "characters/pets/char_sheru.vrm",
+      "size_bytes": 6764876,
+      "sha256": "2edc1d3ed8fe69f9e8de2adad14f6196c36007ccd69bb2f1d9cfe08be2c0c586",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_sheru.vrm"
+    },
+    {
+      "name": "char_shiro.vrm",
+      "local_path": "characters/pets/char_shiro.vrm",
+      "size_bytes": 10649092,
+      "sha256": "a3c3531f66c5531fbd10499c8c311eaa971aa7454b9f75aaef058d0ad94d4016",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_shiro.vrm"
+    },
+    {
+      "name": "char_shizee.vrm",
+      "local_path": "characters/pets/char_shizee.vrm",
+      "size_bytes": 9895844,
+      "sha256": "3406bb4ca82a1d65882ad9b11811b37861a4aa8dcf66a40b23885a5f46f4c71c",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_shizee.vrm"
+    },
+    {
+      "name": "char_siko.vrm",
+      "local_path": "characters/pets/char_siko.vrm",
+      "size_bytes": 11364840,
+      "sha256": "d3899c638ee612dbda98d31cdfbfe4374a7e1fbfc1f648aa9ef1d4585c12ea8f",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_siko.vrm"
+    },
+    {
+      "name": "char_simba.vrm",
+      "local_path": "characters/pets/char_simba.vrm",
+      "size_bytes": 11896540,
+      "sha256": "89d991ddf6eb52be129c6aa713a8660fcafd4378ab3226725f851f572399a1d4",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_simba.vrm"
+    },
+    {
+      "name": "char_sinzo.vrm",
+      "local_path": "characters/pets/char_sinzo.vrm",
+      "size_bytes": 8716584,
+      "sha256": "0e63fa5c5a5ca61375d0d6311c0f17ff9051fe4641d9814b3beaa41bdb93030a",
+      "required": false,
+      "download_group": "avatars_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/char_sinzo.vrm"
+    },
+    {
+      "name": "angry_1.vrma",
+      "local_path": "animations/angry_1.vrma",
+      "size_bytes": 108804,
+      "sha256": "02868bf70e858854013e37bca4b945e334eddfb509a4b90c73791cf18f96f6d6",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/angry_1.vrma"
+    },
+    {
+      "name": "angry_2.vrma",
+      "local_path": "animations/angry_2.vrma",
+      "size_bytes": 168008,
+      "sha256": "1e8fb16b889c9054cc44023df63932ff119a87ddab8c5e0f05378a66318b5869",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/angry_2.vrma"
+    },
+    {
+      "name": "animations_metadata_compact.json",
+      "local_path": "animations/animations_metadata_compact.json",
+      "size_bytes": 4511,
+      "sha256": "fca218c44d6002d5f5829c5eb87b13e2668d1270134487b604004c721d0c1a41",
+      "required": true,
+      "download_group": "animations_metadata",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/animations_metadata_compact.json"
+    },
+    {
+      "name": "happy_1.vrma",
+      "local_path": "animations/happy_1.vrma",
+      "size_bytes": 197524,
+      "sha256": "7bc4b0a91cd1feb0afee4600d5f8d800ba3bc64c07b96ca0faf637ed6da6f9e1",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/happy_1.vrma"
+    },
+    {
+      "name": "happy_2.vrma",
+      "local_path": "animations/happy_2.vrma",
+      "size_bytes": 214512,
+      "sha256": "fbe186a11ce3cdb2e0dec7cdf53930f6571c68a574a5adf073f9cf021284fcf8",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/happy_2.vrma"
+    },
+    {
+      "name": "happy_3.vrma",
+      "local_path": "animations/happy_3.vrma",
+      "size_bytes": 143420,
+      "sha256": "93e298c38da0b1f2558eb4304a06938eebca79d8a22f60c80f663252d12583a5",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/happy_3.vrma"
+    },
+    {
+      "name": "happy_4.vrma",
+      "local_path": "animations/happy_4.vrma",
+      "size_bytes": 247092,
+      "sha256": "0ed8ff36a78be0e5a8f0d68e6aa56d327c1fe2d00bd968c31e137de5cc5ef908",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/happy_4.vrma"
+    },
+    {
+      "name": "idle_1.vrma",
+      "local_path": "animations/idle_1.vrma",
+      "size_bytes": 193244,
+      "sha256": "9563c582418bd5b51da473ea85b41722cb5304f84128935c3b570c72316c444a",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/idle_1.vrma"
+    },
+    {
+      "name": "idle_2.vrma",
+      "local_path": "animations/idle_2.vrma",
+      "size_bytes": 443552,
+      "sha256": "7985c8621c2fb965b7d6f5236efa885cfa7fa92995d544f470dc0028864efa13",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/idle_2.vrma"
+    },
+    {
+      "name": "idle_3.vrma",
+      "local_path": "animations/idle_3.vrma",
+      "size_bytes": 492752,
+      "sha256": "a4185076435c7797d169a8e2bd8206696805c46d91d8194ecbe589cd6be24d34",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/idle_3.vrma"
+    },
+    {
+      "name": "laugh.vrma",
+      "local_path": "animations/laugh.vrma",
+      "size_bytes": 232520,
+      "sha256": "b0aa4d11ad72dbfb9d117aa62904bc617d5bc0d384ff731562e7843d190adc2d",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/laugh.vrma"
+    },
+    {
+      "name": "listen_1.vrma",
+      "local_path": "animations/listen_1.vrma",
+      "size_bytes": 293576,
+      "sha256": "e3d9fa72f0bd27cc7fb18e9bdf809de607d6d4731f18c246efd976fb12e7f153",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/listen_1.vrma"
+    },
+    {
+      "name": "listen_2.vrma",
+      "local_path": "animations/listen_2.vrma",
+      "size_bytes": 222796,
+      "sha256": "3a7c6bc77fe9531ae960b9446b60ace26e5b1036768c1c93f040a90b22329eb7",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/listen_2.vrma"
+    },
+    {
+      "name": "neutral_1.vrma",
+      "local_path": "animations/neutral_1.vrma",
+      "size_bytes": 184836,
+      "sha256": "19326e207d3ad8389cfdeda8bc6a2c050a08dfa0395de39c5166503055bfdb87",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/neutral_1.vrma"
+    },
+    {
+      "name": "neutral_2.vrma",
+      "local_path": "animations/neutral_2.vrma",
+      "size_bytes": 159448,
+      "sha256": "50bc14d49d13a7b925763fdbf352b4de9aaa87d5ca3536de8de1de373c224726",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/neutral_2.vrma"
+    },
+    {
+      "name": "neutral_3.vrma",
+      "local_path": "animations/neutral_3.vrma",
+      "size_bytes": 174200,
+      "sha256": "2e0dbd5234f4eb94982727764a1d29545d3883ca3b217e9e78db4736a63df803",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/neutral_3.vrma"
+    },
+    {
+      "name": "neutral_4.vrma",
+      "local_path": "animations/neutral_4.vrma",
+      "size_bytes": 196412,
+      "sha256": "36689b32a61118b8b938e71b26951514c825759d960fd176a50ec4206993a061",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/neutral_4.vrma"
+    },
+    {
+      "name": "nod_1.vrma",
+      "local_path": "animations/nod_1.vrma",
+      "size_bytes": 137860,
+      "sha256": "c5f715092eacacc827b52c984ebd5c8b8d991b2e34102fbc03235b01c6bcbbe8",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/nod_1.vrma"
+    },
+    {
+      "name": "nod_2.vrma",
+      "local_path": "animations/nod_2.vrma",
+      "size_bytes": 148776,
+      "sha256": "f63bf415512e740375c47306c4c0b9d921fcab64f45c80be994fe7d17dc9f4a0",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/nod_2.vrma"
+    },
+    {
+      "name": "nod_3.vrma",
+      "local_path": "animations/nod_3.vrma",
+      "size_bytes": 146148,
+      "sha256": "6a0b24b783b8436f61dc66d87aaecff96b8b9226b58a20d051c4a660129a8d84",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/nod_3.vrma"
+    },
+    {
+      "name": "nod_4.vrma",
+      "local_path": "animations/nod_4.vrma",
+      "size_bytes": 107528,
+      "sha256": "1c73e142305ae33e356a185145c3bf482d8fcda5057f632e60dd5ecda3b8c726",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/nod_4.vrma"
+    },
+    {
+      "name": "nod_5.vrma",
+      "local_path": "animations/nod_5.vrma",
+      "size_bytes": 110708,
+      "sha256": "7cac053d27467ce6a218e733aa67639448c5d473953ef37177ab5fe2dabd994f",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/nod_5.vrma"
+    },
+    {
+      "name": "relax_1.vrma",
+      "local_path": "animations/relax_1.vrma",
+      "size_bytes": 274556,
+      "sha256": "24e06ed8a1d322ce1406b7e1b5cc867a6c8e7520957c75958730d86565a6c224",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/relax_1.vrma"
+    },
+    {
+      "name": "relax_2.vrma",
+      "local_path": "animations/relax_2.vrma",
+      "size_bytes": 189020,
+      "sha256": "15d64c5e3c8a8ef0757e03320fcc371297733d76a470371a2f697c231a6bf037",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/relax_2.vrma"
+    },
+    {
+      "name": "sad_1.vrma",
+      "local_path": "animations/sad_1.vrma",
+      "size_bytes": 151204,
+      "sha256": "7d011478fbff385bdde6ea0314a4035740571c5fdfb9902c8799fdb8ce189626",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/sad_1.vrma"
+    },
+    {
+      "name": "sad_2.vrma",
+      "local_path": "animations/sad_2.vrma",
+      "size_bytes": 232504,
+      "sha256": "4e919764ef17252d14f5163cdaec37ed19844d35127d161287379ef53f4262af",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/sad_2.vrma"
+    },
+    {
+      "name": "shake_1.vrma",
+      "local_path": "animations/shake_1.vrma",
+      "size_bytes": 143512,
+      "sha256": "8b08c9fb483f75d177d2b498c377bf99ebc58b2d1d102d794006ba5bf1edfed5",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/shake_1.vrma"
+    },
+    {
+      "name": "shake_2.vrma",
+      "local_path": "animations/shake_2.vrma",
+      "size_bytes": 153400,
+      "sha256": "381ad245f7d86b209f1d66a40c1466c7b360d213b4e371a509002c1493357b09",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/shake_2.vrma"
+    },
+    {
+      "name": "shrug_1.vrma",
+      "local_path": "animations/shrug_1.vrma",
+      "size_bytes": 101228,
+      "sha256": "40db0f7c6d61200136c3a48f77d8cede1557cc62e468f5aca46cbd80e1da5f47",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/shrug_1.vrma"
+    },
+    {
+      "name": "shrug_2.vrma",
+      "local_path": "animations/shrug_2.vrma",
+      "size_bytes": 191096,
+      "sha256": "dc2f88be8acd50e9cda6424a60b9b0b851d7aef685641176a5678191200aad55",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/shrug_2.vrma"
+    },
+    {
+      "name": "talk_1.vrma",
+      "local_path": "animations/talk_1.vrma",
+      "size_bytes": 268464,
+      "sha256": "74f50c1b63bb8c2b19276dd7db26c9e8096da72acb521d4e635b059730e78bd8",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/talk_1.vrma"
+    },
+    {
+      "name": "talk_2.vrma",
+      "local_path": "animations/talk_2.vrma",
+      "size_bytes": 560376,
+      "sha256": "1648d8a03d7e563cad203fa88b80cfd7629e70292cbcc406bc730ac1ffc8bf60",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/talk_2.vrma"
+    },
+    {
+      "name": "talk_3.vrma",
+      "local_path": "animations/talk_3.vrma",
+      "size_bytes": 495012,
+      "sha256": "b5d9605ebb566fb811b52e81fa826ad3b47601d349994540c65a33a001ed1aac",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/talk_3.vrma"
+    },
+    {
+      "name": "talk_4.vrma",
+      "local_path": "animations/talk_4.vrma",
+      "size_bytes": 294652,
+      "sha256": "3b1c1155dfac93d4d4d3a44deecc17420cd191cbec9b68e795f19bc6d05e0e6e",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/talk_4.vrma"
+    },
+    {
+      "name": "talk_5.vrma",
+      "local_path": "animations/talk_5.vrma",
+      "size_bytes": 268236,
+      "sha256": "888fdf85e40ddb6c328b267e8ff9bd4e1003543f6c4adc4c22545241ef11b40c",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/talk_5.vrma"
+    },
+    {
+      "name": "think_1.vrma",
+      "local_path": "animations/think_1.vrma",
+      "size_bytes": 342212,
+      "sha256": "bde19e90366f644888b145d0339c172763e919dd58c72239a5856761fd9983ea",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/think_1.vrma"
+    },
+    {
+      "name": "think_2.vrma",
+      "local_path": "animations/think_2.vrma",
+      "size_bytes": 169120,
+      "sha256": "b35d2b106df93a77b66f154c7c2cdbda75798b95513afb437acc5c9c16da7348",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/think_2.vrma"
+    },
+    {
+      "name": "wave_1.vrma",
+      "local_path": "animations/wave_1.vrma",
+      "size_bytes": 218660,
+      "sha256": "8bd33d84e90c0243987924c2f27d826f0b3343cfa8d1607a4e2f0bb9ce8af643",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/wave_1.vrma"
+    },
+    {
+      "name": "wave_2.vrma",
+      "local_path": "animations/wave_2.vrma",
+      "size_bytes": 309464,
+      "sha256": "788371d87156b5836594cd87ac18e929d19b75fbe5e9e3865ec7fbe6d50ba135",
+      "required": true,
+      "download_group": "animations",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/wave_2.vrma"
+    },
+    {
+      "name": "audio_04_divine_sargam.mp3",
+      "local_path": "audio/instrumental/audio_04_divine_sargam.mp3",
+      "size_bytes": 2828034,
+      "sha256": "f54c17cb6a9dfbcad69e699c7edc6fa01d0cb294f9c9fb027478e176661aba3b",
+      "required": false,
+      "download_group": "audio",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/audio_04_divine_sargam.mp3"
+    },
+    {
+      "name": "audio_05_unspoken_words.mp3",
+      "local_path": "audio/instrumental/audio_05_unspoken_words.mp3",
+      "size_bytes": 3000145,
+      "sha256": "98f9c5503f7f84a42b8f77bc1656d46940c133465ffd150e574e0660ffaa684a",
+      "required": false,
+      "download_group": "audio",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/audio_05_unspoken_words.mp3"
+    },
+    {
+      "name": "audio_02_chal_re_dil.mp3",
+      "local_path": "audio/vocals/audio_02_chal_re_dil.mp3",
+      "size_bytes": 3111790,
+      "sha256": "f67379f7bd71f40a006ac021ceccc5c3fba1f8f09b41c7d739cd5da36c62e8b7",
+      "required": false,
+      "download_group": "audio",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/audio_02_chal_re_dil.mp3"
+    },
+    {
+      "name": "audio_03_madhur_tarana.mp3",
+      "local_path": "audio/vocals/audio_03_madhur_tarana.mp3",
+      "size_bytes": 2776951,
+      "sha256": "0ba546e00b3774dc44912f2e63ca644685dc9793ff0b5bee2548a1554d336dd9",
+      "required": false,
+      "download_group": "audio",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/audio_03_madhur_tarana.mp3"
+    },
+    {
+      "name": "bg_solid_01_midnight_navy.webp",
+      "local_path": "backgrounds/images/solid/bg_solid_01_midnight_navy.webp",
+      "size_bytes": 5158,
+      "sha256": "815475e335d71916a41b98a7b269f65833cc1a41723db254fc692ac69f571b31",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_01_midnight_navy.webp"
+    },
+    {
+      "name": "bg_solid_02_warm_ivory.webp",
+      "local_path": "backgrounds/images/solid/bg_solid_02_warm_ivory.webp",
+      "size_bytes": 8232,
+      "sha256": "9c0d32b51d31f38e331ef865f445d7f0842935c5dc57b95377ecb9762c8ddef7",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_02_warm_ivory.webp"
+    },
+    {
+      "name": "bg_solid_03_sage_green.webp",
+      "local_path": "backgrounds/images/solid/bg_solid_03_sage_green.webp",
+      "size_bytes": 7570,
+      "sha256": "73572f882c467efc8b805309960297f7b7f55a0b1c547075a190fc12d08c6511",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_03_sage_green.webp"
+    },
+    {
+      "name": "bg_solid_04_dusty_lavender.webp",
+      "local_path": "backgrounds/images/solid/bg_solid_04_dusty_lavender.webp",
+      "size_bytes": 9798,
+      "sha256": "bf9c87fda2157500f7bef0cee7a43c40202dbfc1b7913ca5f2bfa0d67aa30f2c",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_04_dusty_lavender.webp"
+    },
+    {
+      "name": "bg_solid_05_muted_rose.webp",
+      "local_path": "backgrounds/images/solid/bg_solid_05_muted_rose.webp",
+      "size_bytes": 6910,
+      "sha256": "cef1a5ba5ff3734a288ac7a4d89165f9a9aedfb1343b4df2aaff9a9dd49b3808",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_05_muted_rose.webp"
+    },
+    {
+      "name": "bg_solid_06_white.webp",
+      "local_path": "backgrounds/images/solid/bg_solid_06_white.webp",
+      "size_bytes": 3396,
+      "sha256": "1f0aac370f63f57fda942a0d7c0a4e8c986fa4f7f0bca501e154de7a7885d9f8",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_06_white.webp"
+    },
+    {
+      "name": "bg_solid_07_dark_black.webp",
+      "local_path": "backgrounds/images/solid/bg_solid_07_dark_black.webp",
+      "size_bytes": 4386,
+      "sha256": "47668f98c0acee25c45dd6be6562f6d50600b1a1a5dc35f70e9fd34cb6423ea2",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_07_dark_black.webp"
+    },
+    {
+      "name": "bg_solid_08_aubergine.webp",
+      "local_path": "backgrounds/images/solid/bg_solid_08_aubergine.webp",
+      "size_bytes": 5440,
+      "sha256": "b36b1c63aa31f2e7a68b1649916eea87186acf497458e14280bae7836b03a896",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_08_aubergine.webp"
+    },
+    {
+      "name": "bg_solid_09_shy_violet.webp",
+      "local_path": "backgrounds/images/solid/bg_solid_09_shy_violet.webp",
+      "size_bytes": 5960,
+      "sha256": "889f077cb25dc1c1c0346b2a0b001f2bbd7fabf8bf798e63b952399e106fc93b",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_09_shy_violet.webp"
+    },
+    {
+      "name": "bg_solid_10_baby_pink.webp",
+      "local_path": "backgrounds/images/solid/bg_solid_10_baby_pink.webp",
+      "size_bytes": 7400,
+      "sha256": "1c31773a807541c1ef95f9f067ecd8f4903d58b447f1006f1d46fe0ac609355f",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_solid_10_baby_pink.webp"
+    },
+    {
+      "name": "bg_01_sakura_dream_garden.webp",
+      "local_path": "backgrounds/images/themes/bg_01_sakura_dream_garden.webp",
+      "size_bytes": 1380642,
+      "sha256": "08a75f1bac2f4183923b21002cc71fefc2b72441d34736e0fcc9249d1d784600",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_01_sakura_dream_garden.webp"
+    },
+    {
+      "name": "bg_02_kingdom_above_clouds.webp",
+      "local_path": "backgrounds/images/themes/bg_02_kingdom_above_clouds.webp",
+      "size_bytes": 544624,
+      "sha256": "6645c0c5a3ee1ac1bdc0cd7028602c4388dece2b006d4deeaa2a32abc18c0ac0",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_02_kingdom_above_clouds.webp"
+    },
+    {
+      "name": "bg_03_enchanted_moonlight_forest.webp",
+      "local_path": "backgrounds/images/themes/bg_03_enchanted_moonlight_forest.webp",
+      "size_bytes": 1076310,
+      "sha256": "ca9bb6775b72f9f9cc8904382228c00784df38e248b968c22a998ae15baf1477",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_03_enchanted_moonlight_forest.webp"
+    },
+    {
+      "name": "bg_04_cozy_midnight_apartment.webp",
+      "local_path": "backgrounds/images/themes/bg_04_cozy_midnight_apartment.webp",
+      "size_bytes": 1436542,
+      "sha256": "a8c2277d7d23585ffb5751e884d202c9304bc6346cdc9c88f67de2113b95d6ac",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_04_cozy_midnight_apartment.webp"
+    },
+    {
+      "name": "bg_05_neon_future_city.webp",
+      "local_path": "backgrounds/images/themes/bg_05_neon_future_city.webp",
+      "size_bytes": 1081812,
+      "sha256": "0a3cfdfae6d9c25f98674999917ee598f207c8e90b87271afeca2fc73ed456f6",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_05_neon_future_city.webp"
+    },
+    {
+      "name": "bg_06_emerald_mountain_paradise.webp",
+      "local_path": "backgrounds/images/themes/bg_06_emerald_mountain_paradise.webp",
+      "size_bytes": 1404572,
+      "sha256": "13d2b97550df76fbd1bd47d33a01664b268f8d1457284f9404056e9f14e9d1eb",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_06_emerald_mountain_paradise.webp"
+    },
+    {
+      "name": "bg_07_golden_desert_oasis.webp",
+      "local_path": "backgrounds/images/themes/bg_07_golden_desert_oasis.webp",
+      "size_bytes": 600916,
+      "sha256": "c9c033118eca0fab32ebd55b70b2e57ec56fb679c9baba3f78be6e57a78647fa",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_07_golden_desert_oasis.webp"
+    },
+    {
+      "name": "bg_08_crystal_wonderland.webp",
+      "local_path": "backgrounds/images/themes/bg_08_crystal_wonderland.webp",
+      "size_bytes": 847840,
+      "sha256": "3362dfac581353fcd92d473a2e583b7192daaafed717a1118c85a089ceb05886",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_08_crystal_wonderland.webp"
+    },
+    {
+      "name": "bg_09_ocean_of_dreams.webp",
+      "local_path": "backgrounds/images/themes/bg_09_ocean_of_dreams.webp",
+      "size_bytes": 784392,
+      "sha256": "31bbf784d3da598b34eb3e550139e5896928da05c6206e4ce9f1ba4af14b5f7a",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_09_ocean_of_dreams.webp"
+    },
+    {
+      "name": "bg_10_winter_wonderland_village.webp",
+      "local_path": "backgrounds/images/themes/bg_10_winter_wonderland_village.webp",
+      "size_bytes": 671964,
+      "sha256": "7762f32a432d0a3f6f95b0218ba63ee3a7df7daa8f899e9e7b0c14e193f48942",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_10_winter_wonderland_village.webp"
+    },
+    {
+      "name": "bg_11_imperial_marble_palace.webp",
+      "local_path": "backgrounds/images/themes/bg_11_imperial_marble_palace.webp",
+      "size_bytes": 801870,
+      "sha256": "a8c582854a15b6105dee2a0da9e52f553724ed0db8b738167e31ff4df6de80b2",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_11_imperial_marble_palace.webp"
+    },
+    {
+      "name": "bg_12_lost_underwater_kingdom.webp",
+      "local_path": "backgrounds/images/themes/bg_12_lost_underwater_kingdom.webp",
+      "size_bytes": 533056,
+      "sha256": "dba03f25d74e3fabacf83de4682a90e92179648b3d57c98587dbff6abd3ffb6e",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_12_lost_underwater_kingdom.webp"
+    },
+    {
+      "name": "bg_13_celestial_observatory.webp",
+      "local_path": "backgrounds/images/themes/bg_13_celestial_observatory.webp",
+      "size_bytes": 542040,
+      "sha256": "4018a55a7c8793db0da2d1d6e89b5e0528d016d785689c3928289362acbe6232",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_13_celestial_observatory.webp"
+    },
+    {
+      "name": "bg_14_grand_ancient_library.webp",
+      "local_path": "backgrounds/images/themes/bg_14_grand_ancient_library.webp",
+      "size_bytes": 1138692,
+      "sha256": "b23b4a2e6c6bd860fdb80b8f763a0e1fedf4076f164511f3dbcbfd1ae778d02c",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_14_grand_ancient_library.webp"
+    },
+    {
+      "name": "bg_15_lantern_river_kingdom.webp",
+      "local_path": "backgrounds/images/themes/bg_15_lantern_river_kingdom.webp",
+      "size_bytes": 577276,
+      "sha256": "0260fd4ee1f94fa116cab60d6fd6676a333b3b080666bd66e1a2e124b406957f",
+      "required": false,
+      "download_group": "backgrounds_optional",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_15_lantern_river_kingdom.webp"
+    },
+    {
+      "name": "bg_thumb_bg_01_sakura_dream_garden.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_01_sakura_dream_garden.webp",
+      "size_bytes": 57500,
+      "sha256": "728e103f507ff07bd16984cc31e69407dd88c8b6567f0d85b108c160d83bc6e0",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_01_sakura_dream_garden.webp"
+    },
+    {
+      "name": "bg_thumb_bg_02_kingdom_above_clouds.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_02_kingdom_above_clouds.webp",
+      "size_bytes": 29660,
+      "sha256": "eed2c2a340cae258729e60bfdf3abf3bfad91628f0e171f8349f08dde287e098",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_02_kingdom_above_clouds.webp"
+    },
+    {
+      "name": "bg_thumb_bg_03_enchanted_moonlight_forest.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_03_enchanted_moonlight_forest.webp",
+      "size_bytes": 54772,
+      "sha256": "2c9198ce6d316fee22fd76fbe5a1bbda6ba25c42db05c64ee335451a9f419ce4",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_03_enchanted_moonlight_forest.webp"
+    },
+    {
+      "name": "bg_thumb_bg_04_cozy_midnight_apartment.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_04_cozy_midnight_apartment.webp",
+      "size_bytes": 56248,
+      "sha256": "10f3165da2524842e37567c84fd2011c8eee1a91983348fd9ecd7f939c75a01a",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_04_cozy_midnight_apartment.webp"
+    },
+    {
+      "name": "bg_thumb_bg_05_neon_future_city.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_05_neon_future_city.webp",
+      "size_bytes": 46684,
+      "sha256": "b6331e1de5d97dc5dc9a155b35f243579aff5276e3aa9ddf17b0caf6563dbc8a",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_05_neon_future_city.webp"
+    },
+    {
+      "name": "bg_thumb_bg_06_emerald_mountain_paradise.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_06_emerald_mountain_paradise.webp",
+      "size_bytes": 39662,
+      "sha256": "6bba3814b00e4066f880c5690c4009f341775c3a35d08b1d83d16269f7c51839",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_06_emerald_mountain_paradise.webp"
+    },
+    {
+      "name": "bg_thumb_bg_07_golden_desert_oasis.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_07_golden_desert_oasis.webp",
+      "size_bytes": 22974,
+      "sha256": "3a8a795cfa40b910c59746adbfde7428509e4344ed1c7297906bb6b8f2c8429f",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_07_golden_desert_oasis.webp"
+    },
+    {
+      "name": "bg_thumb_bg_08_crystal_wonderland.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_08_crystal_wonderland.webp",
+      "size_bytes": 41664,
+      "sha256": "132824e49c852ac34652f44bf7fefb945ce7ee98f461f3b94918ab9677ef4a09",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_08_crystal_wonderland.webp"
+    },
+    {
+      "name": "bg_thumb_bg_09_ocean_of_dreams.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_09_ocean_of_dreams.webp",
+      "size_bytes": 36830,
+      "sha256": "deeb13e81cce2dd848b8d9082201d102f8813a94e88a05078c21e2ee59d9a977",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_09_ocean_of_dreams.webp"
+    },
+    {
+      "name": "bg_thumb_bg_10_winter_wonderland_village.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_10_winter_wonderland_village.webp",
+      "size_bytes": 33564,
+      "sha256": "d2da67636a2fbc3613df432caf69c7b29624ea890c6fc7e5188c728ea032c701",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_10_winter_wonderland_village.webp"
+    },
+    {
+      "name": "bg_thumb_bg_11_imperial_marble_palace.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_11_imperial_marble_palace.webp",
+      "size_bytes": 35508,
+      "sha256": "44117d55d648bcdcc01142e88cfac89c0e7db56d8fc748b9106df69e144dc721",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_11_imperial_marble_palace.webp"
+    },
+    {
+      "name": "bg_thumb_bg_12_lost_underwater_kingdom.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_12_lost_underwater_kingdom.webp",
+      "size_bytes": 35644,
+      "sha256": "a07f12f29230b78fb0b4dad0f7ef8265f4dd17fd4b31375b80f840d8fbb781d1",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_12_lost_underwater_kingdom.webp"
+    },
+    {
+      "name": "bg_thumb_bg_13_celestial_observatory.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_13_celestial_observatory.webp",
+      "size_bytes": 29884,
+      "sha256": "fa95073fd0ee94232063074c862f3602edaf465a213522a8852eda140e409d8b",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_13_celestial_observatory.webp"
+    },
+    {
+      "name": "bg_thumb_bg_14_grand_ancient_library.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_14_grand_ancient_library.webp",
+      "size_bytes": 48730,
+      "sha256": "dd4ed3787e673c96d237731308618bf7ae6d836ddcb6ab19c5b6ff847738200d",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_14_grand_ancient_library.webp"
+    },
+    {
+      "name": "bg_thumb_bg_15_lantern_river_kingdom.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_15_lantern_river_kingdom.webp",
+      "size_bytes": 29632,
+      "sha256": "3c2c7f71aae45808fabb64dc0321ac1203758d76fa93dd788c5150327cf52fac",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_15_lantern_river_kingdom.webp"
+    },
+    {
+      "name": "bg_thumb_bg_solid_01_midnight_navy.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_solid_01_midnight_navy.webp",
+      "size_bytes": 666,
+      "sha256": "c00d3788a43b80f65b78b16139a21c62a8452385ba678ff3ab1553433d847067",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_solid_01_midnight_navy.webp"
+    },
+    {
+      "name": "bg_thumb_bg_solid_02_warm_ivory.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_solid_02_warm_ivory.webp",
+      "size_bytes": 832,
+      "sha256": "9e0bdf91907cf0e527c3ae02ae69ae1cccaf29e622fa60738b6c803417ac5b50",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_solid_02_warm_ivory.webp"
+    },
+    {
+      "name": "bg_thumb_bg_solid_03_sage_green.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_solid_03_sage_green.webp",
+      "size_bytes": 918,
+      "sha256": "db04e3f73c23e8384e17202f0ef81f499f801cedbbe4fe040ffbb610bfc417ad",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_solid_03_sage_green.webp"
+    },
+    {
+      "name": "bg_thumb_bg_solid_04_dusty_lavender.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_solid_04_dusty_lavender.webp",
+      "size_bytes": 1052,
+      "sha256": "658bd236854bebd8f34ce1b8772b427674daeebe229d70cafdf33d2f2a741904",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_solid_04_dusty_lavender.webp"
+    },
+    {
+      "name": "bg_thumb_bg_solid_05_muted_rose.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_solid_05_muted_rose.webp",
+      "size_bytes": 918,
+      "sha256": "2ba8983ae73182215303236df5bdb7ff5b41b38fbd0dc0b033e9f17d62fed6d3",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_solid_05_muted_rose.webp"
+    },
+    {
+      "name": "bg_thumb_bg_solid_06_white.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_solid_06_white.webp",
+      "size_bytes": 484,
+      "sha256": "e28a268cf861627d8ae97d77fda4c743a8364901cace72d10b528702f91f203f",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_solid_06_white.webp"
+    },
+    {
+      "name": "bg_thumb_bg_solid_07_dark_black.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_solid_07_dark_black.webp",
+      "size_bytes": 592,
+      "sha256": "e40166d8e72843a1403f2cba2ee8dcfe845b5849c8b91b22fa13cac1fa8dc5d7",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_solid_07_dark_black.webp"
+    },
+    {
+      "name": "bg_thumb_bg_solid_08_aubergine.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_solid_08_aubergine.webp",
+      "size_bytes": 730,
+      "sha256": "3ed816edd616d759e26e405dd018e6d5950ce4a856890c44026c5f6860b9707a",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_solid_08_aubergine.webp"
+    },
+    {
+      "name": "bg_thumb_bg_solid_09_shy_violet.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_solid_09_shy_violet.webp",
+      "size_bytes": 720,
+      "sha256": "29fbf9fb469b46711b9b4f74dfeef39b00c93dc4ac63a21d786ee49cd4af9617",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_solid_09_shy_violet.webp"
+    },
+    {
+      "name": "bg_thumb_bg_solid_10_baby_pink.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_bg_solid_10_baby_pink.webp",
+      "size_bytes": 768,
+      "sha256": "e8403ea682c898c5eeab1225616c691ce5fc74b478567923bd2c886574adb556",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_bg_solid_10_baby_pink.webp"
+    },
+    {
+      "name": "bg_thumb_vid_01_door_beyond_flood.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_01_door_beyond_flood.webp",
+      "size_bytes": 25554,
+      "sha256": "8123fb61927ff940911b08c20485212c5bb650b9e7bcb150a973e0d7919103b4",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_01_door_beyond_flood.webp"
+    },
+    {
+      "name": "bg_thumb_vid_02_endless_seaside_station.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_02_endless_seaside_station.webp",
+      "size_bytes": 29946,
+      "sha256": "9dec3180c991accb986497aaab124274f3039536615e9921ce5d391a1af0f0a6",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_02_endless_seaside_station.webp"
+    },
+    {
+      "name": "bg_thumb_vid_03_rainy_hydrangea_lane.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_03_rainy_hydrangea_lane.webp",
+      "size_bytes": 37510,
+      "sha256": "2e9d9cde8d208b7259ff08519761f9b2c384d1ed2c121d203ad69cbb40f884c2",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_03_rainy_hydrangea_lane.webp"
+    },
+    {
+      "name": "bg_thumb_vid_04_green_valley_village.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_04_green_valley_village.webp",
+      "size_bytes": 39924,
+      "sha256": "61c3647fc96878d22e2426d2e92106f9bea742d94cb11294cd296c95dbe9977f",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_04_green_valley_village.webp"
+    },
+    {
+      "name": "bg_thumb_vid_05_summer_sky_shrine.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_05_summer_sky_shrine.webp",
+      "size_bytes": 47406,
+      "sha256": "ecff3e20499917d8fc0efaa260f8952d064dd74bbe4edcc5fa8fac88f7e76566",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_05_summer_sky_shrine.webp"
+    },
+    {
+      "name": "bg_thumb_vid_06_neon_rain_bedroom.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_06_neon_rain_bedroom.webp",
+      "size_bytes": 27004,
+      "sha256": "b79c4c02b2465963370090781a38e637c796dd83511a968b80456a3e153ba4f1",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_06_neon_rain_bedroom.webp"
+    },
+    {
+      "name": "bg_thumb_vid_07_old_japanese_home.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_07_old_japanese_home.webp",
+      "size_bytes": 27464,
+      "sha256": "51ec19b49b5ed1b364fa36932fd0728a389e92eb9d9c9556f76943b049336cd9",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_07_old_japanese_home.webp"
+    },
+    {
+      "name": "bg_thumb_vid_08_rainy_stone_cottage.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_08_rainy_stone_cottage.webp",
+      "size_bytes": 23836,
+      "sha256": "43c872a5f0729cceb1afeb5f9c4e72e789965affe4e7b0437468ef8eb3820359",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_08_rainy_stone_cottage.webp"
+    },
+    {
+      "name": "bg_thumb_vid_09_midnight_train_cabin.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_09_midnight_train_cabin.webp",
+      "size_bytes": 19712,
+      "sha256": "cf10343d38bff30b3212d4c1baa902c6f51d472ecde32f28d05fe425acb1af51",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_09_midnight_train_cabin.webp"
+    },
+    {
+      "name": "bg_thumb_vid_10_rainy_glasshouse.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_10_rainy_glasshouse.webp",
+      "size_bytes": 55402,
+      "sha256": "e7d1d6b0638c9f7ef3165bd999a83e4ec604c2ad5ca5455cbc38d10be6909c69",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_10_rainy_glasshouse.webp"
+    },
+    {
+      "name": "bg_thumb_vid_11_monsoon_tea_highlands.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_11_monsoon_tea_highlands.webp",
+      "size_bytes": 39814,
+      "sha256": "1750b019fab87f911086fe7200a7ab05dc2abf0a214e6ee83da6078a424225b9",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_11_monsoon_tea_highlands.webp"
+    },
+    {
+      "name": "bg_thumb_vid_12_lonely_lighthouse.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_12_lonely_lighthouse.webp",
+      "size_bytes": 22124,
+      "sha256": "23187eb40475e8276c05cb765c25fe5d487d6b9e1b5d02da51f40aa0c925cb56",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_12_lonely_lighthouse.webp"
+    },
+    {
+      "name": "bg_thumb_vid_13_aurora_glacier_fjord.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_13_aurora_glacier_fjord.webp",
+      "size_bytes": 24982,
+      "sha256": "be62fb1fcbf0a6e4b42812dd888a72e9024e87ffdc344b791c4dc2fdbb299bfc",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_13_aurora_glacier_fjord.webp"
+    },
+    {
+      "name": "bg_thumb_vid_14_golden_clocktower.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_14_golden_clocktower.webp",
+      "size_bytes": 37788,
+      "sha256": "09b091a7200b47a984dc407bbc7ad8c4ea2a60477224992b3916efafa98b689b",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_14_golden_clocktower.webp"
+    },
+    {
+      "name": "bg_thumb_vid_15_golden_autumn_japan.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_15_golden_autumn_japan.webp",
+      "size_bytes": 52100,
+      "sha256": "3abc2cb2c2ceb0cc7d6e7037aaffadd8f9a8c73588e8da18f682695d4ebf9e31",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_15_golden_autumn_japan.webp"
+    },
+    {
+      "name": "bg_thumb_vid_16_beyond_the_stars.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_16_beyond_the_stars.webp",
+      "size_bytes": 25486,
+      "sha256": "b9b3128de60b6d35af82c795a6b8614f7dd769cb0ec7a5bae48a8b93d3b92be5",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_16_beyond_the_stars.webp"
+    },
+    {
+      "name": "bg_thumb_vid_17_old_town_after_rain.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_17_old_town_after_rain.webp",
+      "size_bytes": 29740,
+      "sha256": "cb0722cc9e336297adf4257c78932043f8ebce4c78f11c8377b6851c3fde10ed",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_17_old_town_after_rain.webp"
+    },
+    {
+      "name": "bg_thumb_vid_18_sunset_mediterranean_harbor.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_18_sunset_mediterranean_harbor.webp",
+      "size_bytes": 30400,
+      "sha256": "59f3487f541fe68c56eca5ecccb3b2d0cc6bd8c27ec07a89b6667c828646fa57",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_18_sunset_mediterranean_harbor.webp"
+    },
+    {
+      "name": "bg_thumb_vid_19_hidden_waterfall_grotto.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_19_hidden_waterfall_grotto.webp",
+      "size_bytes": 39100,
+      "sha256": "04418419874059241e74127181e280613ed4b922b4923a508dcae7665f439f88",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_19_hidden_waterfall_grotto.webp"
+    },
+    {
+      "name": "bg_thumb_vid_20_under_the_milky_way.webp",
+      "local_path": "backgrounds/thumbnails/bg_thumb_vid_20_under_the_milky_way.webp",
+      "size_bytes": 28798,
+      "sha256": "270ef694714f67effcd70dc7e7e43bbca50960041df05b99267e41a9a8a1654f",
+      "required": true,
+      "download_group": "backgrounds_thumbnails",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_thumb_vid_20_under_the_milky_way.webp"
+    },
+    {
+      "name": "bg_vid_01_door_beyond_flood.mp4",
+      "local_path": "backgrounds/videos/bg_vid_01_door_beyond_flood.mp4",
+      "size_bytes": 6116860,
+      "sha256": "cfe6d521fed5096fb42a4003dadfa0dff61fa449d6de29f6ec887b3f07e5ded4",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_01_door_beyond_flood.mp4"
+    },
+    {
+      "name": "bg_vid_02_endless_seaside_station.mp4",
+      "local_path": "backgrounds/videos/bg_vid_02_endless_seaside_station.mp4",
+      "size_bytes": 6578220,
+      "sha256": "0936592788ab4b1c2bb563ddb7189677ba87d9e39c7fc7575f21a21194121047",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_02_endless_seaside_station.mp4"
+    },
+    {
+      "name": "bg_vid_03_rainy_hydrangea_lane.mp4",
+      "local_path": "backgrounds/videos/bg_vid_03_rainy_hydrangea_lane.mp4",
+      "size_bytes": 9323377,
+      "sha256": "2a6691667614402df7275e94e57d07c643bc04f277d69f8399b514bed467ea37",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_03_rainy_hydrangea_lane.mp4"
+    },
+    {
+      "name": "bg_vid_04_green_valley_village.mp4",
+      "local_path": "backgrounds/videos/bg_vid_04_green_valley_village.mp4",
+      "size_bytes": 13208589,
+      "sha256": "650c03aa2bc985833765b4b8f8ae2382f798bb46bf464c8762cff497f7a43ce5",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_04_green_valley_village.mp4"
+    },
+    {
+      "name": "bg_vid_05_summer_sky_shrine.mp4",
+      "local_path": "backgrounds/videos/bg_vid_05_summer_sky_shrine.mp4",
+      "size_bytes": 11712623,
+      "sha256": "2beb1530df8e938331b23aa3b07d1177192f26c85d6dca918633f9d1cd4fb68f",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_05_summer_sky_shrine.mp4"
+    },
+    {
+      "name": "bg_vid_06_neon_rain_bedroom.mp4",
+      "local_path": "backgrounds/videos/bg_vid_06_neon_rain_bedroom.mp4",
+      "size_bytes": 7752950,
+      "sha256": "95aa6cccdd84aab0d5caba8b459d54e278ab2210a8efec719b41ec76c4881829",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_06_neon_rain_bedroom.mp4"
+    },
+    {
+      "name": "bg_vid_07_old_japanese_home.mp4",
+      "local_path": "backgrounds/videos/bg_vid_07_old_japanese_home.mp4",
+      "size_bytes": 7386224,
+      "sha256": "ec8184cb396adaca016b8d36c4fdc0a58c3d815e066bb7307c9de345ff781b91",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_07_old_japanese_home.mp4"
+    },
+    {
+      "name": "bg_vid_08_rainy_stone_cottage.mp4",
+      "local_path": "backgrounds/videos/bg_vid_08_rainy_stone_cottage.mp4",
+      "size_bytes": 6906513,
+      "sha256": "aa2bb490ab402d3f5a72550d30d276373ada7345d47f6d6fc963fb61dae5b98a",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_08_rainy_stone_cottage.mp4"
+    },
+    {
+      "name": "bg_vid_09_midnight_train_cabin.mp4",
+      "local_path": "backgrounds/videos/bg_vid_09_midnight_train_cabin.mp4",
+      "size_bytes": 5146552,
+      "sha256": "11b85752c7d395e5210294d71dcd371a28a4a7a51f62abe0b4cb955ff6a22573",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_09_midnight_train_cabin.mp4"
+    },
+    {
+      "name": "bg_vid_10_rainy_glasshouse.mp4",
+      "local_path": "backgrounds/videos/bg_vid_10_rainy_glasshouse.mp4",
+      "size_bytes": 12576534,
+      "sha256": "7b36f6696bbc1eb3951e3099917d5bd04b0f614fb5390d4b26c0facea9148b8e",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_10_rainy_glasshouse.mp4"
+    },
+    {
+      "name": "bg_vid_11_monsoon_tea_highlands.mp4",
+      "local_path": "backgrounds/videos/bg_vid_11_monsoon_tea_highlands.mp4",
+      "size_bytes": 11387272,
+      "sha256": "906fe9d78de7bc31d61a46cebfffe0e2cfe18e4eef89aeff5a938e6848e2f310",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_11_monsoon_tea_highlands.mp4"
+    },
+    {
+      "name": "bg_vid_12_lonely_lighthouse.mp4",
+      "local_path": "backgrounds/videos/bg_vid_12_lonely_lighthouse.mp4",
+      "size_bytes": 6647924,
+      "sha256": "c284ac312faa418414d8a8141e8f44dc72dc2bf91f4df01a8436a6a93cc8d115",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_12_lonely_lighthouse.mp4"
+    },
+    {
+      "name": "bg_vid_13_aurora_glacier_fjord.mp4",
+      "local_path": "backgrounds/videos/bg_vid_13_aurora_glacier_fjord.mp4",
+      "size_bytes": 6854473,
+      "sha256": "ac9c1ea06c56bc061ad7e55a7ea4f86d6499ffcbfa28f40614a72bd8d1437d17",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_13_aurora_glacier_fjord.mp4"
+    },
+    {
+      "name": "bg_vid_14_golden_clocktower.mp4",
+      "local_path": "backgrounds/videos/bg_vid_14_golden_clocktower.mp4",
+      "size_bytes": 9389149,
+      "sha256": "8386bb825a3aed3fbe873d1aeca5ddd49dbc826f406b5508f44647b92b77fbdc",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_14_golden_clocktower.mp4"
+    },
+    {
+      "name": "bg_vid_15_golden_autumn_japan.mp4",
+      "local_path": "backgrounds/videos/bg_vid_15_golden_autumn_japan.mp4",
+      "size_bytes": 13879572,
+      "sha256": "9e1fe8f210fd09ca3c7e327c39f5f9912a2c3050c13a92efceb4103fc2c6f8c1",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_15_golden_autumn_japan.mp4"
+    },
+    {
+      "name": "bg_vid_16_beyond_the_stars.mp4",
+      "local_path": "backgrounds/videos/bg_vid_16_beyond_the_stars.mp4",
+      "size_bytes": 4099065,
+      "sha256": "60ac3b55a9bec89470c9aa4599c296b9faa51805a35362a0ba293027f3590ec8",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_16_beyond_the_stars.mp4"
+    },
+    {
+      "name": "bg_vid_17_old_town_after_rain.mp4",
+      "local_path": "backgrounds/videos/bg_vid_17_old_town_after_rain.mp4",
+      "size_bytes": 8330880,
+      "sha256": "be762837872651ae6ebc80a75a632b248a65bf08859632ed25cb3d9d05384883",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_17_old_town_after_rain.mp4"
+    },
+    {
+      "name": "bg_vid_18_sunset_mediterranean_harbor.mp4",
+      "local_path": "backgrounds/videos/bg_vid_18_sunset_mediterranean_harbor.mp4",
+      "size_bytes": 10742146,
+      "sha256": "5c012fb73c8789fd38a6cc4e34e9f926f788a157f2a8d77ce4a4782d97d0848c",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_18_sunset_mediterranean_harbor.mp4"
+    },
+    {
+      "name": "bg_vid_19_hidden_waterfall_grotto.mp4",
+      "local_path": "backgrounds/videos/bg_vid_19_hidden_waterfall_grotto.mp4",
+      "size_bytes": 13853585,
+      "sha256": "39928343da5591fbc46a8ebebe1569e3e9e77dccdcccdc4b0042cc7f83d89fe1",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_19_hidden_waterfall_grotto.mp4"
+    },
+    {
+      "name": "bg_vid_20_under_the_milky_way.mp4",
+      "local_path": "backgrounds/videos/bg_vid_20_under_the_milky_way.mp4",
+      "size_bytes": 11190778,
+      "sha256": "738122b72fb4b874e2bb1fa0cb02836296bfd5c64dd95c646d24ba50263ec5e4",
+      "required": false,
+      "download_group": "backgrounds_videos",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/bg_vid_20_under_the_milky_way.mp4"
+    },
+    {
+      "name": "modelcard_aaradhya.webp",
+      "local_path": "model_cards/modelcard_aaradhya.webp",
+      "size_bytes": 996348,
+      "sha256": "410e13e39e9db763a07d34601c7a1f8438e2fcfeb6f38a4c77f448a05835147e",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_aaradhya.webp"
+    },
+    {
+      "name": "modelcard_aaru.webp",
+      "local_path": "model_cards/modelcard_aaru.webp",
+      "size_bytes": 971382,
+      "sha256": "8d0a19fd6663a54e2a4328691ceb6f1ae4ea8df6beae0b6858495c924d5f1413",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_aaru.webp"
+    },
+    {
+      "name": "modelcard_aashi.webp",
+      "local_path": "model_cards/modelcard_aashi.webp",
+      "size_bytes": 877464,
+      "sha256": "b5fc3b58367fb77602e2643580d1a3b6c19ba992b413bde8157f9e41a069d6af",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_aashi.webp"
+    },
+    {
+      "name": "modelcard_aayan.webp",
+      "local_path": "model_cards/modelcard_aayan.webp",
+      "size_bytes": 1116588,
+      "sha256": "cb9e9bdfba6aeca99eab02777d28303a39aaf02772e25ef92080f57fee2ad395",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_aayan.webp"
+    },
+    {
+      "name": "modelcard_avinash.webp",
+      "local_path": "model_cards/modelcard_avinash.webp",
+      "size_bytes": 952298,
+      "sha256": "00913b5287657f9d1026e0f5aa77ab4e16cb36c330e5e3331989d46376a4328f",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_avinash.webp"
+    },
+    {
+      "name": "modelcard_ayush.webp",
+      "local_path": "model_cards/modelcard_ayush.webp",
+      "size_bytes": 1150980,
+      "sha256": "4bb9a1d595383bda989e919a4967b50774341573c235b5becfdf66486cd185ff",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_ayush.webp"
+    },
+    {
+      "name": "modelcard_bhairav.webp",
+      "local_path": "model_cards/modelcard_bhairav.webp",
+      "size_bytes": 1155036,
+      "sha256": "8ab95bb9fd5eb085ce259970fb9bfd0096b61ce41bc7e0e9aefff56b5922231d",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_bhairav.webp"
+    },
+    {
+      "name": "modelcard_billo.webp",
+      "local_path": "model_cards/modelcard_billo.webp",
+      "size_bytes": 1075012,
+      "sha256": "32bd0f894c39c94c73e926402b09e6e577374ff3cb106f40eab500857a6c75e2",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_billo.webp"
+    },
+    {
+      "name": "modelcard_bimbo.webp",
+      "local_path": "model_cards/modelcard_bimbo.webp",
+      "size_bytes": 1037056,
+      "sha256": "ec963d0d35df38397213d05a3a6a55561c4ed8eac119999a1eff26b49a063067",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_bimbo.webp"
+    },
+    {
+      "name": "modelcard_coco.webp",
+      "local_path": "model_cards/modelcard_coco.webp",
+      "size_bytes": 1016684,
+      "sha256": "bc6d77cd93f3bf5d525bfed6a5350e1543d46ad2232bba48ac9f12e2dd4a483f",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_coco.webp"
+    },
+    {
+      "name": "modelcard_daksh.webp",
+      "local_path": "model_cards/modelcard_daksh.webp",
+      "size_bytes": 940642,
+      "sha256": "303393849c5b95a8e4ce11acddc5573ecdd87e2339eb3f3d2930c3fba9404312",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_daksh.webp"
+    },
+    {
+      "name": "modelcard_hina.webp",
+      "local_path": "model_cards/modelcard_hina.webp",
+      "size_bytes": 838594,
+      "sha256": "e06146e3fe158145569afcb0259875b65e5aa336ba212bdca0831f9f0b082e6b",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_hina.webp"
+    },
+    {
+      "name": "modelcard_hinata.webp",
+      "local_path": "model_cards/modelcard_hinata.webp",
+      "size_bytes": 990942,
+      "sha256": "8f602a0d879fe97d30b3efda8f78c5086491de5310d30b1238b4cad8d9a7c89c",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_hinata.webp"
+    },
+    {
+      "name": "modelcard_jaanu.webp",
+      "local_path": "model_cards/modelcard_jaanu.webp",
+      "size_bytes": 912948,
+      "sha256": "6521c0c2131b5be04938c14a51ee5288900aec2b83f5e5d529005dff47ec0f3d",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_jaanu.webp"
+    },
+    {
+      "name": "modelcard_jaanvi.webp",
+      "local_path": "model_cards/modelcard_jaanvi.webp",
+      "size_bytes": 899484,
+      "sha256": "96b3e1d6c26fa91cb789447e0c21f1603efb2e1424cfb2992921d3b260cbc36a",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_jaanvi.webp"
+    },
+    {
+      "name": "modelcard_jisan.webp",
+      "local_path": "model_cards/modelcard_jisan.webp",
+      "size_bytes": 929050,
+      "sha256": "776be15c98cd83655810641d72654ad1f47cbbbe8b79b3ac254d4d13a3afa4b4",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_jisan.webp"
+    },
+    {
+      "name": "modelcard_juhi.webp",
+      "local_path": "model_cards/modelcard_juhi.webp",
+      "size_bytes": 759042,
+      "sha256": "952422f53e7001b6b598d40ffa2773eae4e7216c31fd7ed1bbb3e5a4c811316e",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_juhi.webp"
+    },
+    {
+      "name": "modelcard_kairav.webp",
+      "local_path": "model_cards/modelcard_kairav.webp",
+      "size_bytes": 1116154,
+      "sha256": "9ca038cdd32d1a9bce4d0a5ddd84401f815e4012ad985abfad9fc98ecb1cc4b1",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_kairav.webp"
+    },
+    {
+      "name": "modelcard_kaju.webp",
+      "local_path": "model_cards/modelcard_kaju.webp",
+      "size_bytes": 1101920,
+      "sha256": "9bb12c3670f0ce5cb93afee933dc5467b6e923abcb9758c2c2fc7cdaa783c5ef",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_kaju.webp"
+    },
+    {
+      "name": "modelcard_kartik.webp",
+      "local_path": "model_cards/modelcard_kartik.webp",
+      "size_bytes": 1043606,
+      "sha256": "4e7c218d28efe66b0c5c19b0f22a54afd4d8498245f9e5ff3943abd2c7488989",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_kartik.webp"
+    },
+    {
+      "name": "modelcard_kiwi.webp",
+      "local_path": "model_cards/modelcard_kiwi.webp",
+      "size_bytes": 1047272,
+      "sha256": "92812e851fdfddaa17af34923e5eee7caab9c5f03ff0bedc6d7dd2816a91d371",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_kiwi.webp"
+    },
+    {
+      "name": "modelcard_kulfi.webp",
+      "local_path": "model_cards/modelcard_kulfi.webp",
+      "size_bytes": 1129444,
+      "sha256": "530c6222a90e41726ddd46af189a77f841f8c6e962dd01b9aebc6fd345dcbd0f",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_kulfi.webp"
+    },
+    {
+      "name": "modelcard_maanvi.webp",
+      "local_path": "model_cards/modelcard_maanvi.webp",
+      "size_bytes": 1029780,
+      "sha256": "5fbca1e0c99eb1c6cd834515f583f62029071473a870df7731bb7f5a2faceb8c",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_maanvi.webp"
+    },
+    {
+      "name": "modelcard_mahi.webp",
+      "local_path": "model_cards/modelcard_mahi.webp",
+      "size_bytes": 936478,
+      "sha256": "a78862db1aea805096a8cecb9b0541207219ccaf0a6f8d520400f502c79d61f0",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_mahi.webp"
+    },
+    {
+      "name": "modelcard_mahima.webp",
+      "local_path": "model_cards/modelcard_mahima.webp",
+      "size_bytes": 768648,
+      "sha256": "38ee9b41639c8c4a54260ad4e4cd61fb72794681eea734011027bf5e5dae480a",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_mahima.webp"
+    },
+    {
+      "name": "modelcard_max.webp",
+      "local_path": "model_cards/modelcard_max.webp",
+      "size_bytes": 1057428,
+      "sha256": "c816e37245d460ccbc7d5f66bcfa72a2245b5c818b07e40779df8a99591f4e39",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_max.webp"
+    },
+    {
+      "name": "modelcard_mishti.webp",
+      "local_path": "model_cards/modelcard_mishti.webp",
+      "size_bytes": 919432,
+      "sha256": "77e4ac51af47f2092f1a568a05ef91209f6c9e2c1a0a03c33e2409bdff058a4b",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_mishti.webp"
+    },
+    {
+      "name": "modelcard_nishant.webp",
+      "local_path": "model_cards/modelcard_nishant.webp",
+      "size_bytes": 1085574,
+      "sha256": "33bc154f2992da0920c389ae7b16380055e0e6f3899e886c3b719691d9abe1e0",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_nishant.webp"
+    },
+    {
+      "name": "modelcard_parth.webp",
+      "local_path": "model_cards/modelcard_parth.webp",
+      "size_bytes": 912620,
+      "sha256": "6d8ff65c1a1fa742080b0c3a233c79a8bc346c7eac7486156b28e29eb4ba021a",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_parth.webp"
+    },
+    {
+      "name": "modelcard_pihu.webp",
+      "local_path": "model_cards/modelcard_pihu.webp",
+      "size_bytes": 1132822,
+      "sha256": "dd32229ab270ee59eea2a3b9e600997a9d895103d9d4841eed231ef9ea262044",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_pihu.webp"
+    },
+    {
+      "name": "modelcard_reyan.webp",
+      "local_path": "model_cards/modelcard_reyan.webp",
+      "size_bytes": 1119132,
+      "sha256": "c6c980168ede5ea5181408d04cea36b3c97fa361a3c1800f3fde7cd34ef94e3e",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_reyan.webp"
+    },
+    {
+      "name": "modelcard_reyansh.webp",
+      "local_path": "model_cards/modelcard_reyansh.webp",
+      "size_bytes": 851066,
+      "sha256": "0450dda5677f2fee09d05276ddddf77b0c188c7b3924fc32771ca84e3a1dfe38",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_reyansh.webp"
+    },
+    {
+      "name": "modelcard_ritik.webp",
+      "local_path": "model_cards/modelcard_ritik.webp",
+      "size_bytes": 1022048,
+      "sha256": "7f852cee4002a43e097caa5e208ab405a0c99cd93cdd2a8c987d74e775bf588e",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_ritik.webp"
+    },
+    {
+      "name": "modelcard_ritika.webp",
+      "local_path": "model_cards/modelcard_ritika.webp",
+      "size_bytes": 925402,
+      "sha256": "cedc2bf50b3c73257ca36b12991c89d22158e6dba23242041562e91e3a767b7a",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_ritika.webp"
+    },
+    {
+      "name": "modelcard_rudra.webp",
+      "local_path": "model_cards/modelcard_rudra.webp",
+      "size_bytes": 1110204,
+      "sha256": "717aadf31ebe438266129b9820e2758316c68c415b87464b9bcdd206e0514e2a",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_rudra.webp"
+    },
+    {
+      "name": "modelcard_rudrani.webp",
+      "local_path": "model_cards/modelcard_rudrani.webp",
+      "size_bytes": 1098854,
+      "sha256": "bd3a7d5fdfa5ac12d07336b2736dc04037d9e0d5f79981037318e632d94e2249",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_rudrani.webp"
+    },
+    {
+      "name": "modelcard_shaurya.webp",
+      "local_path": "model_cards/modelcard_shaurya.webp",
+      "size_bytes": 994618,
+      "sha256": "904798a98b64fd8cc87757317923a1db44db2dd3dee9d1870668a8e7898e2861",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_shaurya.webp"
+    },
+    {
+      "name": "modelcard_sheru.webp",
+      "local_path": "model_cards/modelcard_sheru.webp",
+      "size_bytes": 1179018,
+      "sha256": "a90b8a85fdfd49b921e2707bec9cf448a4fbbc92355b36d9227540c4f878a7fc",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_sheru.webp"
+    },
+    {
+      "name": "modelcard_shiro.webp",
+      "local_path": "model_cards/modelcard_shiro.webp",
+      "size_bytes": 1074434,
+      "sha256": "ceddb3363f2c5c5f125c2937d2f460bd9830f78da81117df3adb54b9bed9e056",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_shiro.webp"
+    },
+    {
+      "name": "modelcard_shivansh.webp",
+      "local_path": "model_cards/modelcard_shivansh.webp",
+      "size_bytes": 899646,
+      "sha256": "c6095f79f73f939fdf429d9de91930d537b562ad0c8fb82f3b43ec8ae13d934c",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_shivansh.webp"
+    },
+    {
+      "name": "modelcard_shizee.webp",
+      "local_path": "model_cards/modelcard_shizee.webp",
+      "size_bytes": 3899994,
+      "sha256": "430893924793181b4f4ccc9f5fa9ced0114e1671602e424b170665cbee4ceb75",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_shizee.webp"
+    },
+    {
+      "name": "modelcard_shweta.webp",
+      "local_path": "model_cards/modelcard_shweta.webp",
+      "size_bytes": 1091938,
+      "sha256": "581f3730df7ba1d509fce5c12de47ebd9c86ffa6f06d2f6e45086c68bf10e397",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_shweta.webp"
+    },
+    {
+      "name": "modelcard_siko.webp",
+      "local_path": "model_cards/modelcard_siko.webp",
+      "size_bytes": 1026936,
+      "sha256": "0e27b0795a357a38d41c95efd0621771b2b0e5ac5fe89d1dcf9cd8600bb9c497",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_siko.webp"
+    },
+    {
+      "name": "modelcard_simba.webp",
+      "local_path": "model_cards/modelcard_simba.webp",
+      "size_bytes": 1135066,
+      "sha256": "0fe2d309d5a569903e2c0c770703d73e1ec9204940f686effb3616da194036fc",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_simba.webp"
+    },
+    {
+      "name": "modelcard_sinzo.webp",
+      "local_path": "model_cards/modelcard_sinzo.webp",
+      "size_bytes": 947430,
+      "sha256": "8bf1076199ffc9bcff5d9df8f9a8917c5b563bead99f53bfd3d25eb2825eee06",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_sinzo.webp"
+    },
+    {
+      "name": "modelcard_sri.webp",
+      "local_path": "model_cards/modelcard_sri.webp",
+      "size_bytes": 892742,
+      "sha256": "3d3da4798e158bb0a3625d7816166d77c1cd87eb373ebe1f0f80ff30f7b1d9b8",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_sri.webp"
+    },
+    {
+      "name": "modelcard_vaani.webp",
+      "local_path": "model_cards/modelcard_vaani.webp",
+      "size_bytes": 888816,
+      "sha256": "bf17d6b554338eeb1a29f8278e8e887f5f5fdbef0b70cd84923f7c3d9af9cdf4",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_vaani.webp"
+    },
+    {
+      "name": "modelcard_veer.webp",
+      "local_path": "model_cards/modelcard_veer.webp",
+      "size_bytes": 1079382,
+      "sha256": "1e314fdf7cd3b8ee4587c52c0d925208991a5253ebc178051523aa6c21ff6cb1",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_veer.webp"
+    },
+    {
+      "name": "modelcard_vijay.webp",
+      "local_path": "model_cards/modelcard_vijay.webp",
+      "size_bytes": 1126818,
+      "sha256": "3a10fa7a0bbc8217a6c7f3635e16b9fbd1c12b5a5d892425c010c987db8faa24",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_vijay.webp"
+    },
+    {
+      "name": "modelcard_yuvraj.webp",
+      "local_path": "model_cards/modelcard_yuvraj.webp",
+      "size_bytes": 1030670,
+      "sha256": "f074b6bf0ef43b7f324b84357e6d5a2df2d60c007e9db65ed5c28de617076d3c",
+      "required": true,
+      "download_group": "model_cards",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/modelcard_yuvraj.webp"
+    },
+    {
+      "name": "badge_beta.webp",
+      "local_path": "users/badges/badge_beta.webp",
+      "size_bytes": 1134832,
+      "sha256": "b6ff734e5d7930f0499f10797106fb663b7192e3806b85a42fffcecbec18c757",
+      "required": true,
+      "download_group": "plan_badges",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/badge_beta.webp"
+    },
+    {
+      "name": "badge_beta_elite.webp",
+      "local_path": "users/badges/badge_beta_elite.webp",
+      "size_bytes": 1468912,
+      "sha256": "a61c1b87e9ebdec8531c8884e57968c6326907a5f76efd8a47b15a0a17d1e537",
+      "required": true,
+      "download_group": "plan_badges",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/badge_beta_elite.webp"
+    },
+    {
+      "name": "dp_01.webp",
+      "local_path": "users/dps/dp_01.webp",
+      "size_bytes": 46130,
+      "sha256": "dd497c308e21f674b55ba348b17b4226e5eb9c28ea0561fd9fa30365c9233efa",
+      "required": true,
+      "download_group": "user_dps",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/dp_01.webp"
+    },
+    {
+      "name": "dp_02.webp",
+      "local_path": "users/dps/dp_02.webp",
+      "size_bytes": 48550,
+      "sha256": "8076d07e2a189dd881b17c04266813fded90b6d90869bddee6627dbc68979ace",
+      "required": true,
+      "download_group": "user_dps",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/dp_02.webp"
+    },
+    {
+      "name": "dp_03.webp",
+      "local_path": "users/dps/dp_03.webp",
+      "size_bytes": 61310,
+      "sha256": "66a28d5b8aa8ba728c6af2421ddd773d2bf0d664a167f2d8f2eaa6844b1c776c",
+      "required": true,
+      "download_group": "user_dps",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/dp_03.webp"
+    },
+    {
+      "name": "dp_04.webp",
+      "local_path": "users/dps/dp_04.webp",
+      "size_bytes": 69320,
+      "sha256": "622c42b905168bbd0c4f1c2be1be4a368fe810dd35ec470e9261ee35a63f55ca",
+      "required": true,
+      "download_group": "user_dps",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/dp_04.webp"
+    },
+    {
+      "name": "dp_05.webp",
+      "local_path": "users/dps/dp_05.webp",
+      "size_bytes": 45656,
+      "sha256": "e4c551b08d4e9ab0e7c14a8256a368491fb7f033d600d013983549e028bcd7cd",
+      "required": true,
+      "download_group": "user_dps",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/dp_05.webp"
+    },
+    {
+      "name": "dp_06.webp",
+      "local_path": "users/dps/dp_06.webp",
+      "size_bytes": 53176,
+      "sha256": "ee48489133ea6fbfe20da2a7ce714ef4c9dbaa9faca3de059b023c14703e3f3b",
+      "required": true,
+      "download_group": "user_dps",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/dp_06.webp"
+    },
+    {
+      "name": "dp_07.webp",
+      "local_path": "users/dps/dp_07.webp",
+      "size_bytes": 65882,
+      "sha256": "b82989bd1ec7f8240a7fc9448bf408ae651a2241a66d2448d5b73a9d03173322",
+      "required": true,
+      "download_group": "user_dps",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/dp_07.webp"
+    },
+    {
+      "name": "dp_08.webp",
+      "local_path": "users/dps/dp_08.webp",
+      "size_bytes": 76702,
+      "sha256": "e6980125a041bb43ccb0a6bda44a74befa3acfb8d2a4ac078f9a09591a839a59",
+      "required": true,
+      "download_group": "user_dps",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/dp_08.webp"
+    },
+    {
+      "name": "dp_09.webp",
+      "local_path": "users/dps/dp_09.webp",
+      "size_bytes": 41026,
+      "sha256": "d2f9ee869b66a8952d862cf64f0e696c1233b9816ff979f1e06eee42949fa876",
+      "required": true,
+      "download_group": "user_dps",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/dp_09.webp"
+    },
+    {
+      "name": "dp_10.webp",
+      "local_path": "users/dps/dp_10.webp",
+      "size_bytes": 42632,
+      "sha256": "5ae1bcb9186428165485e437f5f121b4467194a90cecf4b5d0c5113e576be0b0",
+      "required": true,
+      "download_group": "user_dps",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/dp_10.webp"
+    },
+    {
+      "name": "dp_11.webp",
+      "local_path": "users/dps/dp_11.webp",
+      "size_bytes": 39628,
+      "sha256": "46c6566e5d09593dc619c14d9534f455535ddb048865d0bd9d674c66af270006",
+      "required": true,
+      "download_group": "user_dps",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/dp_11.webp"
+    },
+    {
+      "name": "dp_12.webp",
+      "local_path": "users/dps/dp_12.webp",
+      "size_bytes": 35616,
+      "sha256": "d562df92a0a7cd8f3b995a3df1fc67bb11467c6b17457b2fc5cac3dfad870c63",
+      "required": true,
+      "download_group": "user_dps",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/dp_12.webp"
+    },
+    {
+      "name": "dp_13.webp",
+      "local_path": "users/dps/dp_13.webp",
+      "size_bytes": 45108,
+      "sha256": "3c7440cc84289c19861b8a01133e54edaafa22cfb1a36cd0f18537ad75c9aa80",
+      "required": true,
+      "download_group": "user_dps",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/dp_13.webp"
+    },
+    {
+      "name": "dp_14.webp",
+      "local_path": "users/dps/dp_14.webp",
+      "size_bytes": 37536,
+      "sha256": "fc28740ee08eb0be9922109f720657b09e01a4fd4966fcb4aa000c7a775077e7",
+      "required": true,
+      "download_group": "user_dps",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/dp_14.webp"
+    },
+    {
+      "name": "dp_15.webp",
+      "local_path": "users/dps/dp_15.webp",
+      "size_bytes": 33354,
+      "sha256": "c36f2bed8aff6b005646a0eb0137adae73164a280f5020bd25c2f670d2fc0d9b",
+      "required": true,
+      "download_group": "user_dps",
+      "download_url": "https://github.com/ayushsinghrajput9097939338-crypto/kamakhyaai-assets/releases/download/v1.0.0-beta/dp_15.webp"
+    }
+  ]
+}
